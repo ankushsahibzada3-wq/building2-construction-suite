@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3952bc;
+  --color-primary-dim: #2b45af;
+  --color-primary-container: #859aff;
+  --color-on-primary: #f2f1ff;
+  --color-on-primary-container: #001867;
+  --color-secondary: #72479e;
+  --color-secondary-container: #e4c6ff;
+  --color-on-secondary-container: #5d3288;
+  --color-tertiary: #8b3799;
+  --color-surface: #f5f6f9;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #eff1f4;
+  --color-surface-container: #e6e8ec;
+  --color-surface-container-high: #e0e3e6;
+  --color-surface-container-highest: #dadde1;
+  --color-on-surface: #2c2f31;
+  --color-on-surface-variant: #595c5e;
+  --color-outline: #75777a;
+  --color-outline-variant: #abadb0;
+  --color-error: #b41340;
+  --color-error-container: #f74b6d;
+  --color-background: #f5f6f9;
+  --color-on-background: #2c2f31;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+}
+.primary-gradient-text {
+  background: linear-gradient(to right, var(--color-primary), var(--color-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.primary-gradient-bg {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+}
+.success-gradient {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+.amber-gradient {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--color-surface-container-highest);
+  border-radius: 10px;
+}
+
+@keyframes fadeInSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-in {
+  animation: fadeInSlideUp 0.5s ease-out forwards;
+}
+
+@keyframes scan {
+  0% { top: 0; }
+  100% { top: 100%; }
+}
+
+.animate-scan {
+  animation: scan 2s linear infinite;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}

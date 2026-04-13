@@ -1,0 +1,5 @@
+{
+  "name": "Building2 Construction Suite",
+  "description": "A comprehensive construction management suite with AI-powered quotes, project tracking, portfolio, and expenses.",
+  "requestFramePermissions": ["camera"]
+}
